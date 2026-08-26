@@ -123,7 +123,7 @@ export async function cadastrar(nome, email, senha) {
     throw new Error(dados.mensagem || "Não foi possível criar a conta.");
   }
 
-  return dados;
+  return dados; // { sucesso, mensagem, token, usuario }
 }
 
 // ╔═════════════════════════════════════════════════════════════════════╗
